@@ -1,0 +1,21 @@
+Find the largest and smallest element
+Reverse an array
+Check if array is sorted
+Remove duplicates from array
+Find second largest element
+Count frequency of elements
+Find missing number (1 to N)
+Two Sum Problem
+Kadane’s Algorithm (Maximum Subarray Sum)
+Rotate array (left/right)
+Merge two sorted arrays
+
+Must Do
+
+Reverse array
+Second largest element
+Move zeros to end
+Rotate array
+Two sum
+Maximum subarray sum
+Merge intervals (advanced)
